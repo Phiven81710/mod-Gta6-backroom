@@ -1,0 +1,103 @@
+Backroom / Vodka Continued + VISE 1.2.1
+====================================================
+
+GUIDE D’INSTALLATION / INSTALLATION GUIDE
+FRANÇAIS + ENGLISH
+
+============================================================
+VERSION FRANÇAISE
+============================================================
+
+COMPATIBILITÉ
+
+Mod en version alpha. Le seul launcher sur lequel son fonctionnement est confirmé est Vodka Continued avec VISE 1.2.1. La compatibilité avec les autres launchers n’est pas confirmée.
+
+GUIDE D’INSTALLATION
+
+1. Ferme complètement GTA 6 et Vodka Continued.
+
+2. Extrais le fichier ZIP. Il contient deux dossiers : « mods » et « scripts ».
+
+3. Ouvre le dossier Vodka Continued Win64 (le dossier du launcher Vodka). Glisse les deux dossiers « mods » et « scripts » directement à l’intérieur. Si ces dossiers existent déjà, fusionne leur contenu. S’ils n’existent pas, ils seront créés lors de la copie. Ne supprime pas les autres mods déjà installés.
+
+4. Relance Vodka Continued et GTA 6. À pied, hors mission, utilise F6 ou maintiens L3 + R3 pendant 2 secondes pour accéder au mod.
+
+
+FONCTIONNALITÉS ET COMMANDES
+
+Explore le labyrinthe, récupère les pages et évite le monstre. IL existe le voyage rapide qui permet de changer de secteur sans perdre les pages déjà récupérées.
+
+Voyage rapide
+
+Tu peux t'approcher de la plaque murale. Quand le message apparaît, appuie sur Carré
+ou sur G au clavier. Un court fondu au noir couvre le changement de secteur.
+La destination est choisie dans le labyrinthe à plus de 55 m, à au moins 24 m
+du monstre s'il est présent. Les pages sont conservées. Le monstre reste sur place
+pendant le transfert. Relâche la touche avant la prochaine utilisation.
+
+Triangle ou E maintenu ramasse une page. F6 ou L3 + R3 permet de quitter les backrooms.
+
+RÉCAPITULATIF DES COMMANDES
+
+Action                     Clavier       Manette
+Entrer dans le mod         F6            L3 + R3 (2 secondes)
+Ramasser une page          E maintenu    Triangle maintenu
+Voyage rapide              G             Carré
+Quitter le mod             F6            L3 + R3
+
+IMPORTANT
+
+Cette version est une alpha : des bugs peuvent subsister. Il est conseillé de sauvegarder les fichiers existants avant l’installation ou la mise à jour du mod.
+
+Je suis conscient de certains problèmes, notamment de la répartition des pages dans le labyrinthe, qui n’est pas encore optimale, et du fait que le monstre n’est pas encore vraiment effrayant. Des mises à jour sont prévues pour améliorer tout ça progressivement.
+
+La version 0.7 est déjà en préparation ! Elle introduira de nouveaux labyrinthes générés aléatoirement, ainsi que des modifications de la vitesse du monstre et de son comportement envers le joueur.
+
+Un peu de patience, ce n’est que le début ! :) J’espère surtout que vous prendrez plaisir à jouer au mod. Merci pour votre soutien et amusez-vous bien !
+
+============================================================
+ENGLISH VERSION
+============================================================
+
+COMPATIBILITY
+
+This mod is currently in alpha. The only launcher it has been confirmed to work with is Vodka Continued with VISE 1.2.1. Compatibility with other launchers has not been confirmed.
+
+INSTALLATION GUIDE
+
+1. Completely close GTA 6 and Vodka Continued.
+
+2. Extract the ZIP file. It contains two folders: “mods” and “scripts”.
+
+3. Open the Vodka Continued Win64 folder (the Vodka launcher folder). Drag both the “mods” and “scripts” folders directly into it. If these folders already exist, merge their contents. Otherwise, they will be created during the copy. Do not delete any other installed mods.
+
+4. Restart Vodka Continued and GTA 6. While on foot and outside a mission, press F6 or hold L3 + R3 for 2 seconds to enter the mod.
+
+FEATURES AND CONTROLS
+
+Explore the maze, collect pages and avoid the monster. You can fast travel that allows you to switch sectors without losing the pages you have already collected.
+
+Fast travel
+
+Approach the wall plaque. When the prompt appears, press Square or G on your keyboard. A short fade to black covers the transition between sectors.
+The destination is selected within the maze, more than 55 m away and at least 24 m from the monster if it is present. Collected pages are retained. The monster stays in place during the transfer. Release the button before using fast travel again.
+
+Hold Triangle or E to collect a page. Press F6 or L3 + R3 to leave the backrooms.
+
+CONTROLS SUMMARY
+
+Action                     Keyboard       Controller
+Enter the mod              F6             L3 + R3 (2 seconds)
+Collect a page             Hold E         Hold Triangle
+Fast travel                G              Square
+Leave the mod              F6             L3 + R3
+
+IMPORTANT
+
+This is an alpha release, so some bugs may still be present. Backing up existing files before installing or updating the mod is recommended.
+
+I’m aware of some issues, particularly the uneven distribution of pages throughout the maze and the fact that the monster isn’t really scary yet. Updates are planned to gradually improve these aspects.
+
+Version 0.7 is already in development! It will introduce new randomly generated mazes, along with changes to the monster’s movement speed and its behavior towards the player.
+
+Please be a little patient, this is only the beginning! :) Most of all, I hope you have fun playing the mod. Thanks for your support and enjoy!
